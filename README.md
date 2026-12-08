@@ -96,6 +96,10 @@ Project Objective
 
 To demonstrate practical Excel skills in data analysis, reporting, and business intelligence.
 
+## Dashboard Preview
+
+![E-Commerce Sales Dashboard](Screenshot%202026-12-08%20192403.png)
+
 Author
 
 Ritika Chhillar
